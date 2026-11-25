@@ -32,7 +32,7 @@ class TraceFormatter {
 		} elseif ( $element instanceof Element || $element instanceof SerializerNode ) {
 			return $element->getDebugTag();
 		} else {
-			return get_class( $element ) . '#' . substr( md5( spl_object_hash( $element ) ), 0, 8 );
+			return get_class( $element ) . '#' . spl_object_id( $element );
 		}
 	}
 
