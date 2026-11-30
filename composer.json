@@ -28,7 +28,7 @@
 		"symfony/polyfill-php83": "^1.33.0",
 		"symfony/polyfill-php84": "^1.33.0",
 		"symfony/polyfill-php85": "^1.33.0",
-		"wikimedia/utfnormal": "^3.0.1 || ^4.0.0"
+		"wikimedia/utfnormal": "^3.0.1 || ^4.0.0 || ^5.0.0"
 	},
 	"require-dev": {
 		"mediawiki/mediawiki-codesniffer": "52.0.0",
