@@ -1,6 +1,9 @@
 # Release History
 
 ## RemexHtml x.x.x (not yet released)
+* Fix type error in DOMBuilder when attribute name is a number.
+* Replace deprecated spl_object_hash() with spl_object_id().
+* Update dependencies.
 
 ## RemexHtml 6.0.1 (2026-05-06)
 * Fix unexpected conversion of attributes with numeric names to ints.
