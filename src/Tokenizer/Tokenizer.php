@@ -1100,7 +1100,7 @@ class Tokenizer {
 					}
 				}
 
-				$out .= \UtfNormal\Utils::codepointToUtf8( $codepoint );
+				$out .= mb_chr( $codepoint );
 			}
 		}
 		if ( $pos < $length ) {

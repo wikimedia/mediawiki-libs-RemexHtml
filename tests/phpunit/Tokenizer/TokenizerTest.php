@@ -83,7 +83,7 @@ class TokenizerTest extends \PHPUnit\Framework\TestCase {
 		} elseif ( is_string( $value ) ) {
 			return preg_replace_callback( '/\\\\u([0-9a-fA-F]{4})/',
 				static function ( $m ) {
-					return \UtfNormal\Utils::codepointToUtf8( intval( $m[1], 16 ) );
+					return mb_chr( intval( $m[1], 16 ) );
 				},
 				$value );
 		} else {

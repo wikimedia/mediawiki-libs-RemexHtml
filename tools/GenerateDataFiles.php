@@ -352,7 +352,7 @@ EOT;
 		$legacyNumericEntities = [];
 		foreach ( $matches as $match ) {
 			$legacyNumericEntities[ intval( $match[1], 16 ) ] =
-				\UtfNormal\Utils::codepointToUtf8( intval( $match[2], 16 ) );
+				mb_chr( intval( $match[2], 16 ) );
 		}
 
 		$quirkyRegex =
